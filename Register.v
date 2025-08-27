@@ -20,7 +20,7 @@ module Register (add1, add2, w_add, RegWrite, RegWriteData, clk, rst, rs1, rs2);
         // register[0] = 32'd5;
         register[1] = 32'd10;
         register[2] = 32'd17;
-        // register[3] = 32'd13;
+        register[7] = 32'd13;
     end
 
 

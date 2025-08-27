@@ -17,7 +17,7 @@ module Testbench;
     end
 
     initial begin
-        $monitor(uut.Register.register[5]);
+        $monitor(uut.Data_Memory.mem[1]);
     end
 
     initial begin
